@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 · Giữ chân tuần 4 của người trả tiền mới, đang 25% ở đợt mới nhất (đợt 1 40%, đợt 2 37%), dưới ngưỡng đỏ 50% nên màu ĐỎ.
+- Luật chạy đầu tiên: Luật 1 ⏹, vì 2 đợt tuần liên tiếp (đợt 2 37%, đợt 3 25%) đều dưới 50% với mỗi đợt hàng nghìn tài khoản: sáng thứ Hai tôi đóng băng ngân sách quảng cáo và gọi cho 15 người đã bỏ ở tuần 4.
+- Tôi sẽ KHÔNG: đổ thêm tiền quảng cáo để bù số người trả tiền mới, vì đợt 3 đến từ chiến dịch quảng cáo lớn lại giữ chân tệ nhất (tuần 4 chỉ 20%, đường giữ chân chưa phẳng).
