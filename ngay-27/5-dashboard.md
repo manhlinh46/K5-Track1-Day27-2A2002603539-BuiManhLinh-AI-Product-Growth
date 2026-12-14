@@ -24,6 +24,8 @@ Màu viết HOA: `XANH`, `VÀNG`, `ĐỎ`, hoặc `XÁM` khi chưa tính đượ
 
 Đọc thêm từ Khối 2: 9.000 người dùng miễn phí × 2.500đ = 22.500.000đ chi phí AI/tháng, so với lãi gộp ước của 610 người trả tiền = 610 × 71.000 = 43.310.000đ: gói miễn phí đang ăn ≈ 52% lãi gộp. Đợt 3 (sau chiến dịch quảng cáo lớn) không phẳng: W5 16% → W6 13% vẫn rơi, trong khi đợt 1, 2 đã phẳng ở 35% và 32%.
 
+Đọc thêm theo tiêu chí của deck (chỉ để đối chiếu, màu vẫn theo ngưỡng đã commit): ★ "sau 30 ngày đã ngừng rơi chưa": đợt 1 (36 → 35 → 35%) và đợt 2 (33 → 32 → 32%) phẳng từ khoảng W5, đạt "ngừng rơi từ D30"; đợt 3 vẫn rơi ở W6 (≈ D42), chưa đủ D60 để kết luận nhưng đang đi về phía "tới D60 vẫn rơi". Chuyển đổi 5,1% là VÀNG theo NGÀNH RevenueCat 03/2026 (5–8,5%) nhưng ĐỎ theo ngưỡng TỰ TÍNH của tôi (< 5,4%), vì ngành không tính 2.500đ chi phí AI cho mỗi tài khoản miễn phí. Việc có ích ngày đầu 34% cao hơn mốc ví dụ 30% của deck, nhưng L1 của tôi đo cửa sổ 7 ngày nên vẫn XÁM.
+
 ## 5 luật (⏹ = luật ngừng)
 
 1. ⏹ NẾU L2 < 50% TRONG 2 đợt tuần liên tiếp VÀ mỗi đợt ≥ 100 người THÌ đóng băng ngân sách quảng cáo ở mức tuần trước, gọi cho 15 người bỏ ở tuần 4 KHÔNG THÌ cấm đổ thêm quảng cáo, cấm giảm giá để giữ chân.

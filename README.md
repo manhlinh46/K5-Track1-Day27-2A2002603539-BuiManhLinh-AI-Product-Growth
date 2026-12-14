@@ -22,6 +22,7 @@ Trong 120 phút, bạn dựng một **Operating Dashboard một trang** cho mộ
 **Dành cho ai:** không cần code. Cần Google Sheets hoặc Excel, và một công cụ chat AI (ChatGPT, Claude hoặc Gemini, bản miễn phí là đủ) để **phản biện** bài của bạn. Dùng AI thoải mái, miễn là khai trong AI log. Python 3.9+ (không cài thêm thư viện) và Git chỉ dùng để **tự kiểm trước khi nộp**. [Xem các chặng và điểm tự kiểm](CHECKPOINTS.md).
 
 **Sau buổi học bạn làm được:**
+
 - chốt loại mô hình B2C / B2B / B2B2C theo thực tế hôm nay: ai trả tiền, ai dùng, có chạm được người dùng cuối không;
 - phân biệt chỉ số báo sớm, vận hành, kết quả; chọn đèn bật trước và viết thẻ đèn có định nghĩa chặt và cột `predicts`;
 - bắt chi phí AI trước khi nó hiện ra ở lãi gộp;
@@ -63,15 +64,15 @@ flowchart LR
     T4 --> T5["1:45 Trạm 5<br/>cổng, tô màu, nộp"]
 ```
 
-| Giờ | Phần | Bạn làm ra |
-|---|---|---|
-| 0:00–0:10 | Mở đầu · [chọn bài A / B / C / D](docs/02-bon-de.md) | README mục 1 |
-| 0:10–0:20 | [Trạm 1 · Mô hình](docs/03-tram-1-mo-hinh.md) | [`ngay-27/1-model.md`](ngay-27/1-model.md) |
-| 0:20–0:45 | [Trạm 2 · Chỉ số và thẻ đèn](docs/04-tram-2-chi-so.md) | Tab `metrics` → [`ngay-27/2-metrics.csv`](ngay-27/2-metrics.csv) |
-| 0:45–1:15 | [Trạm 3 · Ngưỡng](docs/05-tram-3-nguong.md) · **trạm nặng nhất** | [`ngay-27/3-thresholds.md`](ngay-27/3-thresholds.md); **commit trước khi mở Khối 2** |
-| 1:15–1:45 | [Trạm 4 · Luật xử lý](docs/06-tram-4-luat.md) · **trạm nặng nhất** | [`ngay-27/4-rules.md`](ngay-27/4-rules.md) |
-| 1:45–2:00 | [Trạm 5 · Cổng 90 ngày, tô màu, nộp](docs/07-tram-5-cong-va-dashboard.md) | [`ngay-27/5-dashboard.md`](ngay-27/5-dashboard.md); README mục 2 |
-| Trước 23:59 cùng ngày | Hoàn thiện, AI log, tự kiểm, nộp | [`ngay-27/AI_SUPPORT_LOG.md`](ngay-27/AI_SUPPORT_LOG.md); link repo trên LMS |
+| Giờ                   | Phần                                                                      | Bạn làm ra                                                                           |
+| --------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| 0:00–0:10             | Mở đầu · [chọn bài A / B / C / D](docs/02-bon-de.md)                      | README mục 1                                                                         |
+| 0:10–0:20             | [Trạm 1 · Mô hình](docs/03-tram-1-mo-hinh.md)                             | [`ngay-27/1-model.md`](ngay-27/1-model.md)                                           |
+| 0:20–0:45             | [Trạm 2 · Chỉ số và thẻ đèn](docs/04-tram-2-chi-so.md)                    | Tab `metrics` → [`ngay-27/2-metrics.csv`](ngay-27/2-metrics.csv)                     |
+| 0:45–1:15             | [Trạm 3 · Ngưỡng](docs/05-tram-3-nguong.md) · **trạm nặng nhất**          | [`ngay-27/3-thresholds.md`](ngay-27/3-thresholds.md); **commit trước khi mở Khối 2** |
+| 1:15–1:45             | [Trạm 4 · Luật xử lý](docs/06-tram-4-luat.md) · **trạm nặng nhất**        | [`ngay-27/4-rules.md`](ngay-27/4-rules.md)                                           |
+| 1:45–2:00             | [Trạm 5 · Cổng 90 ngày, tô màu, nộp](docs/07-tram-5-cong-va-dashboard.md) | [`ngay-27/5-dashboard.md`](ngay-27/5-dashboard.md); README mục 2                     |
+| Trước 23:59 cùng ngày | Hoàn thiện, AI log, tự kiểm, nộp                                          | [`ngay-27/AI_SUPPORT_LOG.md`](ngay-27/AI_SUPPORT_LOG.md); link repo trên LMS         |
 
 Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch từng mốc, hoặc chạy **bản 90 phút** (xem [docs/01](docs/01-overview.md#bản-90-phút)).
 
@@ -86,29 +87,29 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## Cấu trúc repo
 
-| Thư mục, file | Dùng để |
-|---|---|
-| [`README.md`](README.md) | **Mục 1** thông tin người nộp, **mục 2** 3 dòng trả lời sếp |
-| [`ngay-27/`](ngay-27/) | Bài làm: 5 file của 5 trạm và AI log |
-| [`docs/`](docs/) | Hướng dẫn từng trạm, bốn bài để chọn, số tháng đầu (Khối 2) |
-| [`scripts/`](scripts/) | `tom_tat.py` in tóm tắt dashboard của bạn; `kiem_nop_bai.py` tự kiểm trước khi nộp |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang điểm · cách nộp · điểm tự kiểm từng chặng |
+| Thư mục, file                                                                              | Dùng để                                                                            |
+| ------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
+| [`README.md`](README.md)                                                                   | **Mục 1** thông tin người nộp, **mục 2** 3 dòng trả lời sếp                        |
+| [`ngay-27/`](ngay-27/)                                                                     | Bài làm: 5 file của 5 trạm và AI log                                               |
+| [`docs/`](docs/)                                                                           | Hướng dẫn từng trạm, bốn bài để chọn, số tháng đầu (Khối 2)                        |
+| [`scripts/`](scripts/)                                                                     | `tom_tat.py` in tóm tắt dashboard của bạn; `kiem_nop_bai.py` tự kiểm trước khi nộp |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang điểm · cách nộp · điểm tự kiểm từng chặng                                    |
 
 ## 1. Thông tin người nộp
 
 - Họ và tên: Bùi Mạnh Linh
 - Mã học viên: 2A2002603539
-- Lớp: AI20K K5 · Track 1
+- Lớp: L3A
 - Bài đã chọn: A · Keeply
 
-| Trạm | Ở đâu |
-|---|---|
-| 1 · Mô hình | [`ngay-27/1-model.md`](ngay-27/1-model.md) |
-| 2 · Chỉ số và thẻ đèn | [`ngay-27/2-metrics.csv`](ngay-27/2-metrics.csv) |
-| 3 · Ngưỡng | [`ngay-27/3-thresholds.md`](ngay-27/3-thresholds.md) |
-| 4 · Luật xử lý | [`ngay-27/4-rules.md`](ngay-27/4-rules.md) |
-| 5 · Cổng và dashboard | [`ngay-27/5-dashboard.md`](ngay-27/5-dashboard.md) |
-| AI log | [`ngay-27/AI_SUPPORT_LOG.md`](ngay-27/AI_SUPPORT_LOG.md) |
+| Trạm                  | Ở đâu                                                    |
+| --------------------- | -------------------------------------------------------- |
+| 1 · Mô hình           | [`ngay-27/1-model.md`](ngay-27/1-model.md)               |
+| 2 · Chỉ số và thẻ đèn | [`ngay-27/2-metrics.csv`](ngay-27/2-metrics.csv)         |
+| 3 · Ngưỡng            | [`ngay-27/3-thresholds.md`](ngay-27/3-thresholds.md)     |
+| 4 · Luật xử lý        | [`ngay-27/4-rules.md`](ngay-27/4-rules.md)               |
+| 5 · Cổng và dashboard | [`ngay-27/5-dashboard.md`](ngay-27/5-dashboard.md)       |
+| AI log                | [`ngay-27/AI_SUPPORT_LOG.md`](ngay-27/AI_SUPPORT_LOG.md) |
 
 ## 2. Trả lời sếp (3 dòng)
 

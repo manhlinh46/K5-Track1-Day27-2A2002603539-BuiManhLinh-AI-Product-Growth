@@ -6,7 +6,7 @@ Cách làm: [docs/05](../docs/05-tram-3-nguong.md). **Commit và push file này 
 
 **Phát hiện chính khi suy ngưỡng:** theo Khối 1, hoàn vốn = 420.000 ÷ 71.000 ≈ 5,92 tháng, chỉ dư 0,08 tháng so với mục tiêu 6 tháng. Chi phí AI chỉ cần tăng thêm 1.000đ/người, hoặc CAC tăng thêm 6.000đ, là trượt mục tiêu. Vì vậy dải vàng của O2, O3 rất hẹp: đó là số thật của mô hình, không phải ngưỡng đặt chặt cho đẹp.
 
-**Không dùng nhãn NGÀNH:** tôi không có số benchmark (RevenueCat, ICONIQ) khớp đúng định nghĩa chỉ số của Keeply, nên không bịa số; các ngưỡng dùng TỰ TÍNH hoặc TỰ ĐO.
+**Không dùng nhãn NGÀNH:** tôi không có số benchmark (RevenueCat, ICONIQ) khớp đúng định nghĩa chỉ số của Keeply, nên không bịa số; các ngưỡng dùng TỰ TÍNH hoặc TỰ ĐO. (Sau đó đã có slide bộ chỉ số B2C: xem mục "Đối chiếu với benchmark" ở cuối file.)
 
 | id | Chỉ số | Xanh | Vàng | Đỏ | Nguồn | Lý do (một câu) |
 |---|---|---|---|---|---|---|
@@ -76,3 +76,15 @@ Mỗi bước một dòng, số lấy từ Khối 1. Đã bấm lại bằng má
 - Khối 1: 420.000 ÷ 71.000 ≈ 5,92 tháng (đang ở dải vàng)
 - Mục tiêu công ty: ≤ 6 tháng → **Đỏ > 6 tháng**
 - Muốn CAC tăng 10% vẫn ≤ 6 tháng: hoàn vốn hiện tại ≤ 6 ÷ 1,1 ≈ 5,45 tháng → **Xanh ≤ 5,45 tháng**
+
+## Đối chiếu với benchmark trong deck Day 27 (thêm sau commit ngưỡng 1ae3bae, không đổi ngưỡng nào)
+
+Lúc đặt ngưỡng tôi chưa có slide "Bộ chỉ số B2C". Sau khi có slide, tôi đối chiếu ở đây thay vì sửa bảng trên, vì ngưỡng đã commit trước khi mở Khối 2; sửa bây giờ là đặt lại đích sau khi bắn. Nguồn: NGÀNH: RevenueCat 03/2026 (đo trên hơn 115.000 app, theo slide deck Day 27) · kiểm tra 14/12/2026.
+
+| id | Mức của deck | Ngưỡng của tôi | Đối chiếu, và vì sao tôi giữ ngưỡng của mình |
+|---|---|---|---|
+| O1 | NGÀNH: > 8,5% / 5–8,5% / < 5% | ≥ 5,6% / 5,4–5,6% / < 5,4% | Vạch đỏ của tôi (5,4%) chặt hơn ngành (5%) vì Keeply phải gánh 2.500đ chi phí AI cho mỗi tài khoản miễn phí, ngành không tính phần này. Vạch xanh của tôi (5,6%) thấp hơn nhiều so với ngành (8,5%): 5,6% chỉ là mức để kinh tế đơn vị không vỡ, còn 8,5% là mức tốt của ngành, nên tôi coi 8,5% là đích tăng trưởng, không phải ngưỡng an toàn. |
+| G1 (so với "sau 12 tháng còn bao nhiêu người trả tiền") | NGÀNH: > 30% / 21–30% / < 21% | churn ≤ 5,1% / 5,1–5,6% / > 5,6% mỗi tháng | Trần churn 5,6%/tháng tương đương còn (1 − 0,056)^12 ≈ 50% người trả tiền sau 12 tháng. Nếu Keeply chỉ đạt mức xanh của ngành (30%), churn ≈ 1 − 0,3^(1/12) ≈ 9,5%/tháng, LTV ≈ 71.000 ÷ 0,095 ≈ 743.750đ, LTV/CAC ≈ 1,77 < 3. Mức xanh của ngành quá lỏng với kinh tế đơn vị của Keeply: mục tiêu LTV/CAC ≥ 3 đòi giữ chân gần gấp rưỡi mức tốt của ngành. Đây là rủi ro lớn nhất của mô hình. |
+| L3 (so với "tiền AI nhóm dùng nặng ÷ doanh thu mỗi người") | TỰ ĐO / TỰ TÍNH: < 0,3 / 0,3–0,6 / > 0,6 | Mốc "dùng nặng" 60.000đ/28 ngày; tỷ lệ người vượt mốc ≤ 10% / 10–11,6% / > 11,6% | Mốc 60.000đ của tôi ÷ 99.000 ≈ 0,61, gần trùng vạch đỏ 0,6 của deck. Theo Khối 1, nhóm 10% nặng nhất ở 85.000 ÷ 99.000 ≈ 0,86, tức đã đỏ theo cách đo của deck ngay từ đầu. Tôi giữ L3 (tỷ lệ người vượt mốc) vì nó cho biết nhóm đỏ đó đang to ra hay nhỏ lại. |
+| L2 (so với ★ "sau 30 ngày đã ngừng rơi chưa") | TỰ ĐO: ngừng rơi từ D30 / tới D60 vẫn rơi | Giữ chân tuần 4 của người trả tiền mới ≥ 67% / 50–67% / < 50% | Deck đo hình dạng đường giữ chân (có phẳng không), tôi đo độ cao ở tuần 4. Hai cách bổ sung cho nhau: phẳng nhưng thấp vẫn không đủ LTV. Tôi đọc thêm tiêu chí của deck ở dashboard, không đổi màu. |
+| L1 (so với "% người mới làm được việc có ích ngay ngày đầu") | TỰ ĐO: cao hơn mốc 30% / thấp hơn mốc | chưa có mốc (TỰ ĐO, cửa sổ 7 ngày) | Deck dùng cửa sổ ngày đầu, tôi dùng 7 ngày, vì người ta cài app rồi mới có cuộc họp vài ngày sau. Mốc vẫn là TỰ ĐO, giữ nguyên. |
